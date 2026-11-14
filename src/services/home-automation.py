@@ -33,7 +33,7 @@ def control_light(device_name: str, brightness: int = None, color: str = None, t
         if color_temp is not None:
             data["color_temp_kelvin"] = color_temp
         if brightness is not None:
-            data["brightness"] = brightness
+            data["brightness_pct"] = max(0, min(100, int(brightness)))   # HA takes percent directly; 0 turns it off
         response = post(url, headers=HEADERS, json=data, timeout=5)
 
         if response.status_code == 200:
@@ -49,7 +49,7 @@ def control_light(device_name: str, brightness: int = None, color: str = None, t
 control_light.__doc__ = f"""Sets a SINGLE light's properties in Home Assistant.
 Args:
     device_name: The name of the light device to control. One of: {', '.join(AVAILABLE_LIGHTS)}. If the user asks for a device that is not in this list, return an error message with the available devices. ONLY CHOOSE OPTIONS FROM THIS LIST.
-    brightness: The brightness level (0-255) (assume the user means 0-100 and convert to 0-255. set brightness 0 to turn off the light)
+    brightness: Brightness in percent, 0-100. 0 turns the light off. Leave it out to just turn the light on.
     color: The color of the light. Use only for color not temperature. One of: {', '.join(AVAILABLE_COLORS)}
     temp: Use for changing the color temperature. User will say one of these and select one from here: {', '.join(AVAILABLE_COLOR_TEMPS)}
 """
