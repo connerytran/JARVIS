@@ -1,0 +1,1990 @@
+[
+  {
+    "text": "turn off my monitor light",
+    "category": 1,
+    "kind": "home automation",
+    "lights": "monitor light",
+    "action": "off",
+    "got": {
+      "kind": "home automation",
+      "lights": "monitor light",
+      "action": "off"
+    },
+    "calls": [
+      [
+        "control_light",
+        {
+          "device_name": "monitor light",
+          "brightness": 0
+        }
+      ]
+    ],
+    "checks": {
+      "kind": true,
+      "lights": true,
+      "action": true,
+      "no extra": true
+    },
+    "ms": 1119.1471670172177,
+    "prompt_tokens": 1687,
+    "output_tokens": 28
+  },
+  {
+    "text": "turn on room light 2",
+    "category": 1,
+    "kind": "home automation",
+    "lights": "room light 2",
+    "action": "on",
+    "got": {
+      "kind": "home automation",
+      "lights": "room light 2",
+      "action": "on"
+    },
+    "calls": [
+      [
+        "control_light",
+        {
+          "device_name": "room light 2",
+          "brightness": 100
+        }
+      ]
+    ],
+    "checks": {
+      "kind": true,
+      "lights": true,
+      "action": true,
+      "no extra": true
+    },
+    "ms": 1250.8766669780016,
+    "prompt_tokens": 1688,
+    "output_tokens": 32
+  },
+  {
+    "text": "switch on the monitor light",
+    "category": 1,
+    "kind": "home automation",
+    "lights": "monitor light",
+    "action": "on",
+    "got": {
+      "kind": "home automation",
+      "lights": "monitor light",
+      "action": "on"
+    },
+    "calls": [
+      [
+        "control_light",
+        {
+          "device_name": "monitor light"
+        }
+      ]
+    ],
+    "checks": {
+      "kind": true,
+      "lights": true,
+      "action": true,
+      "no extra": true
+    },
+    "ms": 873.17354202969,
+    "prompt_tokens": 1687,
+    "output_tokens": 22
+  },
+  {
+    "text": "turn off room light 4",
+    "category": 1,
+    "kind": "home automation",
+    "lights": "room light 4",
+    "action": "off",
+    "got": {
+      "kind": "home automation",
+      "lights": "room light 4",
+      "action": "off"
+    },
+    "calls": [
+      [
+        "control_light",
+        {
+          "device_name": "room light 4",
+          "brightness": 0
+        }
+      ]
+    ],
+    "checks": {
+      "kind": true,
+      "lights": true,
+      "action": true,
+      "no extra": true
+    },
+    "ms": 1177.3106249747798,
+    "prompt_tokens": 1688,
+    "output_tokens": 30
+  },
+  {
+    "text": "room light 1 on",
+    "category": 1,
+    "kind": "home automation",
+    "lights": "room light 1",
+    "action": "on",
+    "got": {
+      "kind": "home automation",
+      "lights": "room light 1",
+      "action": "on"
+    },
+    "calls": [
+      [
+        "control_light",
+        {
+          "device_name": "room light 1",
+          "brightness": 100
+        }
+      ]
+    ],
+    "checks": {
+      "kind": true,
+      "lights": true,
+      "action": true,
+      "no extra": true
+    },
+    "ms": 1256.8495000014082,
+    "prompt_tokens": 1687,
+    "output_tokens": 32
+  },
+  {
+    "text": "can you turn off room light 3",
+    "category": 1,
+    "kind": "home automation",
+    "lights": "room light 3",
+    "action": "off",
+    "got": {
+      "kind": "home automation",
+      "lights": "room light 3",
+      "action": "off"
+    },
+    "calls": [
+      [
+        "control_light",
+        {
+          "device_name": "room light 3",
+          "brightness": 0
+        }
+      ]
+    ],
+    "checks": {
+      "kind": true,
+      "lights": true,
+      "action": true,
+      "no extra": true
+    },
+    "ms": 1200.3169159870595,
+    "prompt_tokens": 1690,
+    "output_tokens": 30
+  },
+  {
+    "text": "jarvis turn on my monitor light",
+    "category": 1,
+    "kind": "home automation",
+    "lights": "monitor light",
+    "action": "on",
+    "got": {
+      "kind": "home automation",
+      "lights": "monitor light",
+      "action": "on"
+    },
+    "calls": [
+      [
+        "control_light",
+        {
+          "device_name": "monitor light"
+        }
+      ]
+    ],
+    "checks": {
+      "kind": true,
+      "lights": true,
+      "action": true,
+      "no extra": true
+    },
+    "ms": 939.9122080067173,
+    "prompt_tokens": 1689,
+    "output_tokens": 22
+  },
+  {
+    "text": "shut off room light 1",
+    "category": 1,
+    "kind": "home automation",
+    "lights": "room light 1",
+    "action": "off",
+    "got": {
+      "kind": "home automation",
+      "lights": "room light 1",
+      "action": "off"
+    },
+    "calls": [
+      [
+        "control_light",
+        {
+          "device_name": "room light 1",
+          "brightness": 0
+        }
+      ]
+    ],
+    "checks": {
+      "kind": true,
+      "lights": true,
+      "action": true,
+      "no extra": true
+    },
+    "ms": 1282.5924580101855,
+    "prompt_tokens": 1689,
+    "output_tokens": 30
+  },
+  {
+    "text": "turn on my room lights",
+    "category": 2,
+    "kind": "home automation",
+    "lights": "room lights",
+    "action": "on",
+    "got": {
+      "kind": "home automation",
+      "lights": "room light 1",
+      "action": "on"
+    },
+    "calls": [
+      [
+        "control_light",
+        {
+          "brightness": 100,
+          "device_name": "room light 1"
+        }
+      ]
+    ],
+    "checks": {
+      "kind": true,
+      "lights": false,
+      "action": true,
+      "no extra": true
+    },
+    "ms": 1266.7721660109237,
+    "prompt_tokens": 1687,
+    "output_tokens": 32
+  },
+  {
+    "text": "turn off my room lights",
+    "category": 2,
+    "kind": "home automation",
+    "lights": "room lights",
+    "action": "off",
+    "got": {
+      "kind": "home automation",
+      "lights": "everything",
+      "action": "off"
+    },
+    "calls": [
+      [
+        "control_light",
+        {
+          "device_name": "room light 1",
+          "brightness": 0
+        }
+      ],
+      [
+        "control_light",
+        {
+          "device_name": "room light 2",
+          "brightness": 0
+        }
+      ],
+      [
+        "control_light",
+        {
+          "device_name": "room light 3",
+          "brightness": 0
+        }
+      ],
+      [
+        "control_light",
+        {
+          "device_name": "room light 4",
+          "brightness": 0
+        }
+      ],
+      [
+        "control_light",
+        {
+          "device_name": "monitor light",
+          "brightness": 0
+        }
+      ]
+    ],
+    "checks": {
+      "kind": true,
+      "lights": false,
+      "action": true,
+      "no extra": true
+    },
+    "ms": 5652.597707987297,
+    "prompt_tokens": 1687,
+    "output_tokens": 148
+  },
+  {
+    "text": "room lights on",
+    "category": 2,
+    "kind": "home automation",
+    "lights": "room lights",
+    "action": "on",
+    "got": {
+      "kind": "home automation",
+      "lights": "everything",
+      "action": "on"
+    },
+    "calls": [
+      [
+        "control_light",
+        {
+          "brightness": 100,
+          "device_name": "room light 1"
+        }
+      ],
+      [
+        "control_light",
+        {
+          "device_name": "room light 2",
+          "brightness": 100
+        }
+      ],
+      [
+        "control_light",
+        {
+          "device_name": "room light 3",
+          "brightness": 100
+        }
+      ],
+      [
+        "control_light",
+        {
+          "device_name": "room light 4",
+          "brightness": 100
+        }
+      ],
+      [
+        "control_light",
+        {
+          "device_name": "monitor light",
+          "brightness": 100
+        }
+      ]
+    ],
+    "checks": {
+      "kind": true,
+      "lights": false,
+      "action": true,
+      "no extra": true
+    },
+    "ms": 6008.2227909588255,
+    "prompt_tokens": 1685,
+    "output_tokens": 158
+  },
+  {
+    "text": "turn everything off",
+    "category": 2,
+    "kind": "home automation",
+    "lights": "everything",
+    "action": "off",
+    "got": {
+      "kind": "home automation",
+      "lights": "room lights",
+      "action": "off"
+    },
+    "calls": [
+      [
+        "control_light",
+        {
+          "device_name": "room light 1",
+          "brightness": 0
+        }
+      ],
+      [
+        "control_light",
+        {
+          "device_name": "room light 2",
+          "brightness": 0
+        }
+      ],
+      [
+        "control_light",
+        {
+          "device_name": "room light 3",
+          "brightness": 0
+        }
+      ],
+      [
+        "control_light",
+        {
+          "device_name": "room light 4",
+          "brightness": 0
+        }
+      ],
+      [
+        "get_volume",
+        {}
+      ],
+      [
+        "set_volume",
+        {
+          "volume": 0
+        }
+      ]
+    ],
+    "checks": {
+      "kind": true,
+      "lights": false,
+      "action": true,
+      "no extra": false
+    },
+    "ms": 5829.2610829812475,
+    "prompt_tokens": 1685,
+    "output_tokens": 156
+  },
+  {
+    "text": "turn on all the lights",
+    "category": 2,
+    "kind": "home automation",
+    "lights": "everything",
+    "action": "on",
+    "got": {
+      "kind": "home automation",
+      "lights": "everything",
+      "action": "on"
+    },
+    "calls": [
+      [
+        "control_light",
+        {
+          "device_name": "monitor light",
+          "brightness": 100
+        }
+      ],
+      [
+        "control_light",
+        {
+          "device_name": "room light 1",
+          "brightness": 100
+        }
+      ],
+      [
+        "control_light",
+        {
+          "device_name": "room light 2",
+          "brightness": 100
+        }
+      ],
+      [
+        "control_light",
+        {
+          "device_name": "room light 3",
+          "brightness": 100
+        }
+      ],
+      [
+        "control_light",
+        {
+          "device_name": "room light 4",
+          "brightness": 100
+        }
+      ]
+    ],
+    "checks": {
+      "kind": true,
+      "lights": true,
+      "action": true,
+      "no extra": true
+    },
+    "ms": 5931.786708999425,
+    "prompt_tokens": 1687,
+    "output_tokens": 158
+  },
+  {
+    "text": "switch off all my lights",
+    "category": 2,
+    "kind": "home automation",
+    "lights": "everything",
+    "action": "off",
+    "got": {
+      "kind": "home automation",
+      "lights": "everything",
+      "action": "off"
+    },
+    "calls": [
+      [
+        "control_light",
+        {
+          "device_name": "room light 1",
+          "brightness": 0
+        }
+      ],
+      [
+        "control_light",
+        {
+          "device_name": "room light 2",
+          "brightness": 0
+        }
+      ],
+      [
+        "control_light",
+        {
+          "device_name": "room light 3",
+          "brightness": 0
+        }
+      ],
+      [
+        "control_light",
+        {
+          "device_name": "room light 4",
+          "brightness": 0
+        }
+      ],
+      [
+        "control_light",
+        {
+          "device_name": "monitor light",
+          "brightness": 0
+        }
+      ]
+    ],
+    "checks": {
+      "kind": true,
+      "lights": true,
+      "action": true,
+      "no extra": true
+    },
+    "ms": 5572.821334004402,
+    "prompt_tokens": 1687,
+    "output_tokens": 148
+  },
+  {
+    "text": "make my room lights blue",
+    "category": 3,
+    "kind": "home automation",
+    "lights": "room lights",
+    "action": "color",
+    "value": "blue",
+    "got": {
+      "kind": "home automation",
+      "lights": "room light 1",
+      "action": "color",
+      "value": "blue"
+    },
+    "calls": [
+      [
+        "control_light",
+        {
+          "device_name": "room light 1",
+          "color": "blue"
+        }
+      ]
+    ],
+    "checks": {
+      "kind": true,
+      "lights": false,
+      "action": true,
+      "value": true,
+      "no extra": true
+    },
+    "ms": 1183.6105000111274,
+    "prompt_tokens": 1687,
+    "output_tokens": 30
+  },
+  {
+    "text": "change the monitor light to purple",
+    "category": 3,
+    "kind": "home automation",
+    "lights": "monitor light",
+    "action": "color",
+    "value": "purple",
+    "got": {
+      "kind": "home automation",
+      "lights": "monitor light",
+      "action": "color",
+      "value": "purple"
+    },
+    "calls": [
+      [
+        "control_light",
+        {
+          "color": "purple",
+          "device_name": "monitor light"
+        }
+      ]
+    ],
+    "checks": {
+      "kind": true,
+      "lights": true,
+      "action": true,
+      "value": true,
+      "no extra": true
+    },
+    "ms": 1121.5358750196174,
+    "prompt_tokens": 1688,
+    "output_tokens": 28
+  },
+  {
+    "text": "set room light 2 to red",
+    "category": 3,
+    "kind": "home automation",
+    "lights": "room light 2",
+    "action": "color",
+    "value": "red",
+    "got": {
+      "kind": "home automation",
+      "lights": "room light 2",
+      "action": "color",
+      "value": "red"
+    },
+    "calls": [
+      [
+        "control_light",
+        {
+          "color": "red",
+          "device_name": "room light 2"
+        }
+      ]
+    ],
+    "checks": {
+      "kind": true,
+      "lights": true,
+      "action": true,
+      "value": true,
+      "no extra": true
+    },
+    "ms": 1178.957458003424,
+    "prompt_tokens": 1689,
+    "output_tokens": 30
+  },
+  {
+    "text": "turn my room lights teal",
+    "category": 3,
+    "kind": "home automation",
+    "lights": "room lights",
+    "action": "color",
+    "value": "teal",
+    "got": {
+      "kind": "home automation",
+      "lights": "room light 1",
+      "action": "color",
+      "value": "teal"
+    },
+    "calls": [
+      [
+        "control_light",
+        {
+          "color": "teal",
+          "device_name": "room light 1"
+        }
+      ]
+    ],
+    "checks": {
+      "kind": true,
+      "lights": false,
+      "action": true,
+      "value": true,
+      "no extra": true
+    },
+    "ms": 1210.7122919987887,
+    "prompt_tokens": 1687,
+    "output_tokens": 31
+  },
+  {
+    "text": "make everything green",
+    "category": 3,
+    "kind": "home automation",
+    "lights": "everything",
+    "action": "color",
+    "value": "green",
+    "got": {
+      "kind": "home automation",
+      "lights": "several: room light 1, room light 2, room light 3",
+      "action": "color",
+      "value": "green"
+    },
+    "calls": [
+      [
+        "control_light",
+        {
+          "device_name": "room light 1",
+          "color": "green"
+        }
+      ],
+      [
+        "control_light",
+        {
+          "device_name": "room light 2",
+          "color": "green"
+        }
+      ],
+      [
+        "control_light",
+        {
+          "device_name": "room light 3",
+          "color": "green"
+        }
+      ]
+    ],
+    "checks": {
+      "kind": true,
+      "lights": false,
+      "action": true,
+      "value": true,
+      "no extra": true
+    },
+    "ms": 3910.5787909938954,
+    "prompt_tokens": 1685,
+    "output_tokens": 104
+  },
+  {
+    "text": "monitor light pink please",
+    "category": 3,
+    "kind": "home automation",
+    "lights": "monitor light",
+    "action": "color",
+    "value": "pink",
+    "got": {
+      "kind": "home automation",
+      "lights": "monitor light",
+      "action": "color",
+      "value": "pink"
+    },
+    "calls": [
+      [
+        "control_light",
+        {
+          "device_name": "monitor light",
+          "color": "pink"
+        }
+      ]
+    ],
+    "checks": {
+      "kind": true,
+      "lights": true,
+      "action": true,
+      "value": true,
+      "no extra": true
+    },
+    "ms": 1111.0369169618934,
+    "prompt_tokens": 1686,
+    "output_tokens": 28
+  },
+  {
+    "text": "change room light 4 to crimson",
+    "category": 3,
+    "kind": "home automation",
+    "lights": "room light 4",
+    "action": "color",
+    "value": "crimson",
+    "got": {
+      "kind": "home automation",
+      "lights": "room light 4",
+      "action": "color",
+      "value": "crimson"
+    },
+    "calls": [
+      [
+        "control_light",
+        {
+          "device_name": "room light 4",
+          "color": "crimson"
+        }
+      ]
+    ],
+    "checks": {
+      "kind": true,
+      "lights": true,
+      "action": true,
+      "value": true,
+      "no extra": true
+    },
+    "ms": 1229.286665969994,
+    "prompt_tokens": 1689,
+    "output_tokens": 31
+  },
+  {
+    "text": "set all the lights to gold",
+    "category": 3,
+    "kind": "home automation",
+    "lights": "everything",
+    "action": "color",
+    "value": "gold",
+    "got": {
+      "kind": "home automation",
+      "lights": "several: room light 1, room light 2",
+      "action": "color",
+      "value": "gold"
+    },
+    "calls": [
+      [
+        "control_light",
+        {
+          "device_name": "room light 1",
+          "color": "gold"
+        }
+      ],
+      [
+        "control_light",
+        {
+          "device_name": "room light 2",
+          "color": "gold"
+        }
+      ]
+    ],
+    "checks": {
+      "kind": true,
+      "lights": false,
+      "action": true,
+      "value": true,
+      "no extra": true
+    },
+    "ms": 2350.6916250335053,
+    "prompt_tokens": 1688,
+    "output_tokens": 60
+  },
+  {
+    "text": "set my room lights to warm",
+    "category": 4,
+    "kind": "home automation",
+    "lights": "room lights",
+    "action": "temperature",
+    "value": "warm",
+    "got": {
+      "kind": "home automation",
+      "lights": "room light 1",
+      "action": "temperature",
+      "value": "warm"
+    },
+    "calls": [
+      [
+        "control_light",
+        {
+          "device_name": "room light 1",
+          "temp": "warm"
+        }
+      ]
+    ],
+    "checks": {
+      "kind": true,
+      "lights": false,
+      "action": true,
+      "value": true,
+      "no extra": true
+    },
+    "ms": 1175.08179100696,
+    "prompt_tokens": 1688,
+    "output_tokens": 30
+  },
+  {
+    "text": "make the monitor light cool",
+    "category": 4,
+    "kind": "home automation",
+    "lights": "monitor light",
+    "action": "temperature",
+    "value": "cool",
+    "got": {
+      "kind": "home automation",
+      "lights": "monitor light",
+      "action": "temperature",
+      "value": "cool"
+    },
+    "calls": [
+      [
+        "control_light",
+        {
+          "device_name": "monitor light",
+          "temp": "cool"
+        }
+      ]
+    ],
+    "checks": {
+      "kind": true,
+      "lights": true,
+      "action": true,
+      "value": true,
+      "no extra": true
+    },
+    "ms": 1169.5509999990463,
+    "prompt_tokens": 1687,
+    "output_tokens": 28
+  },
+  {
+    "text": "neutral on room light 3",
+    "category": 4,
+    "kind": "home automation",
+    "lights": "room light 3",
+    "action": "temperature",
+    "value": "neutral",
+    "got": {
+      "kind": "home automation",
+      "lights": "room light 3",
+      "action": "temperature",
+      "value": "neutral"
+    },
+    "calls": [
+      [
+        "control_light",
+        {
+          "device_name": "room light 3",
+          "temp": "neutral"
+        }
+      ]
+    ],
+    "checks": {
+      "kind": true,
+      "lights": true,
+      "action": true,
+      "value": true,
+      "no extra": true
+    },
+    "ms": 1196.0345830302685,
+    "prompt_tokens": 1688,
+    "output_tokens": 30
+  },
+  {
+    "text": "make everything warm",
+    "category": 4,
+    "kind": "home automation",
+    "lights": "everything",
+    "action": "temperature",
+    "value": "warm",
+    "got": {
+      "kind": "home automation",
+      "lights": "everything",
+      "action": "temperature",
+      "value": "warm"
+    },
+    "calls": [
+      [
+        "control_light",
+        {
+          "device_name": "room light 1",
+          "temp": "warm"
+        }
+      ],
+      [
+        "control_light",
+        {
+          "device_name": "room light 2",
+          "temp": "warm"
+        }
+      ],
+      [
+        "control_light",
+        {
+          "device_name": "room light 3",
+          "temp": "warm"
+        }
+      ],
+      [
+        "control_light",
+        {
+          "device_name": "room light 4",
+          "temp": "warm"
+        }
+      ],
+      [
+        "control_light",
+        {
+          "device_name": "monitor light",
+          "temp": "warm"
+        }
+      ]
+    ],
+    "checks": {
+      "kind": true,
+      "lights": true,
+      "action": true,
+      "value": true,
+      "no extra": true
+    },
+    "ms": 5667.66033298336,
+    "prompt_tokens": 1685,
+    "output_tokens": 148
+  },
+  {
+    "text": "switch room light 1 to cool white",
+    "category": 4,
+    "kind": "home automation",
+    "lights": "room light 1",
+    "action": "temperature",
+    "value": "cool",
+    "got": {
+      "kind": "home automation",
+      "lights": "room light 1",
+      "action": "temperature",
+      "value": "cool"
+    },
+    "calls": [
+      [
+        "control_light",
+        {
+          "device_name": "room light 1",
+          "temp": "cool"
+        }
+      ]
+    ],
+    "checks": {
+      "kind": true,
+      "lights": true,
+      "action": true,
+      "value": true,
+      "no extra": true
+    },
+    "ms": 1201.546791009605,
+    "prompt_tokens": 1690,
+    "output_tokens": 30
+  },
+  {
+    "text": "can you set my room lights to neutral",
+    "category": 4,
+    "kind": "home automation",
+    "lights": "room lights",
+    "action": "temperature",
+    "value": "neutral",
+    "got": {
+      "kind": "home automation",
+      "lights": "room light 1",
+      "action": "temperature",
+      "value": "neutral"
+    },
+    "calls": [
+      [
+        "control_light",
+        {
+          "device_name": "room light 1",
+          "temp": "neutral"
+        }
+      ]
+    ],
+    "checks": {
+      "kind": true,
+      "lights": false,
+      "action": true,
+      "value": true,
+      "no extra": true
+    },
+    "ms": 1209.962374996394,
+    "prompt_tokens": 1690,
+    "output_tokens": 30
+  },
+  {
+    "text": "set my room lights to 50 percent",
+    "category": 5,
+    "kind": "home automation",
+    "lights": "room lights",
+    "action": "qwen",
+    "got": {
+      "kind": "home automation",
+      "lights": "room light 1",
+      "action": "on"
+    },
+    "calls": [
+      [
+        "control_light",
+        {
+          "device_name": "room light 1",
+          "brightness": 50
+        }
+      ]
+    ],
+    "checks": {
+      "kind": true,
+      "lights": false,
+      "no extra": true
+    },
+    "ms": 1249.7014590189792,
+    "prompt_tokens": 1691,
+    "output_tokens": 31
+  },
+  {
+    "text": "monitor light at 20",
+    "category": 5,
+    "kind": "home automation",
+    "lights": "monitor light",
+    "action": "qwen",
+    "got": {
+      "kind": "home automation",
+      "lights": "monitor light",
+      "action": "on"
+    },
+    "calls": [
+      [
+        "control_light",
+        {
+          "device_name": "monitor light",
+          "brightness": 20
+        }
+      ]
+    ],
+    "checks": {
+      "kind": true,
+      "lights": true,
+      "no extra": true
+    },
+    "ms": 1169.9969170149416,
+    "prompt_tokens": 1688,
+    "output_tokens": 29
+  },
+  {
+    "text": "dim my room lights",
+    "category": 5,
+    "kind": "home automation",
+    "lights": "room lights",
+    "action": "qwen",
+    "got": {
+      "kind": "home automation",
+      "lights": "room light 1",
+      "action": "on"
+    },
+    "calls": [
+      [
+        "control_light",
+        {
+          "device_name": "room light 1",
+          "brightness": 50
+        }
+      ]
+    ],
+    "checks": {
+      "kind": true,
+      "lights": false,
+      "no extra": true
+    },
+    "ms": 1240.2730839676224,
+    "prompt_tokens": 1686,
+    "output_tokens": 31
+  },
+  {
+    "text": "make the monitor light brighter",
+    "category": 5,
+    "kind": "home automation",
+    "lights": "monitor light",
+    "action": "qwen",
+    "got": {
+      "kind": "home automation",
+      "lights": "monitor light",
+      "action": "on"
+    },
+    "calls": [
+      [
+        "control_light",
+        {
+          "device_name": "monitor light",
+          "brightness": 100
+        }
+      ]
+    ],
+    "checks": {
+      "kind": true,
+      "lights": true,
+      "no extra": true
+    },
+    "ms": 1192.6322089857422,
+    "prompt_tokens": 1687,
+    "output_tokens": 30
+  },
+  {
+    "text": "room lights red at 30 percent",
+    "category": 5,
+    "kind": "home automation",
+    "lights": "room lights",
+    "action": "qwen",
+    "got": {
+      "kind": "home automation",
+      "lights": "room light 1",
+      "action": "color",
+      "value": "red"
+    },
+    "calls": [
+      [
+        "control_light",
+        {
+          "brightness": 30,
+          "color": "red",
+          "device_name": "room light 1"
+        }
+      ]
+    ],
+    "checks": {
+      "kind": true,
+      "lights": false,
+      "no extra": true
+    },
+    "ms": 1470.5351250013337,
+    "prompt_tokens": 1690,
+    "output_tokens": 37
+  },
+  {
+    "text": "turn room light 2 down a bit",
+    "category": 5,
+    "kind": "home automation",
+    "lights": "room light 2",
+    "action": "qwen",
+    "got": {
+      "kind": "home automation",
+      "lights": "room light 2",
+      "action": "on"
+    },
+    "calls": [
+      [
+        "control_light",
+        {
+          "brightness": 50,
+          "device_name": "room light 2"
+        }
+      ]
+    ],
+    "checks": {
+      "kind": true,
+      "lights": true,
+      "no extra": true
+    },
+    "ms": 1244.2035420099273,
+    "prompt_tokens": 1690,
+    "output_tokens": 31
+  },
+  {
+    "text": "set everything to full brightness",
+    "category": 5,
+    "kind": "home automation",
+    "lights": "everything",
+    "action": "qwen",
+    "got": {
+      "kind": "home automation",
+      "lights": "everything",
+      "action": "on"
+    },
+    "calls": [
+      [
+        "control_light",
+        {
+          "device_name": "room light 1",
+          "brightness": 100
+        }
+      ],
+      [
+        "control_light",
+        {
+          "device_name": "room light 2",
+          "brightness": 100
+        }
+      ],
+      [
+        "control_light",
+        {
+          "device_name": "room light 3",
+          "brightness": 100
+        }
+      ],
+      [
+        "control_light",
+        {
+          "device_name": "room light 4",
+          "brightness": 100
+        }
+      ],
+      [
+        "control_light",
+        {
+          "brightness": 100,
+          "device_name": "monitor light"
+        }
+      ]
+    ],
+    "checks": {
+      "kind": true,
+      "lights": true,
+      "no extra": true
+    },
+    "ms": 6113.407249969896,
+    "prompt_tokens": 1687,
+    "output_tokens": 158
+  },
+  {
+    "text": "lower the room lights",
+    "category": 5,
+    "kind": "home automation",
+    "lights": "room lights",
+    "action": "qwen",
+    "got": {
+      "kind": "home automation",
+      "lights": "room light 1",
+      "action": "on"
+    },
+    "calls": [
+      [
+        "control_light",
+        {
+          "device_name": "room light 1",
+          "brightness": 50
+        }
+      ]
+    ],
+    "checks": {
+      "kind": true,
+      "lights": false,
+      "no extra": true
+    },
+    "ms": 1238.380666996818,
+    "prompt_tokens": 1686,
+    "output_tokens": 31
+  },
+  {
+    "text": "kill the room lights",
+    "category": 6,
+    "kind": "home automation",
+    "lights": "room lights",
+    "action": "off",
+    "got": {
+      "kind": "home automation",
+      "lights": "room lights",
+      "action": "off"
+    },
+    "calls": [
+      [
+        "control_light",
+        {
+          "device_name": "room light 1",
+          "brightness": 0
+        }
+      ],
+      [
+        "control_light",
+        {
+          "device_name": "room light 2",
+          "brightness": 0
+        }
+      ],
+      [
+        "control_light",
+        {
+          "device_name": "room light 3",
+          "brightness": 0
+        }
+      ],
+      [
+        "control_light",
+        {
+          "device_name": "room light 4",
+          "brightness": 0
+        }
+      ]
+    ],
+    "checks": {
+      "kind": true,
+      "lights": true,
+      "action": true,
+      "no extra": true
+    },
+    "ms": 4618.579125031829,
+    "prompt_tokens": 1686,
+    "output_tokens": 120
+  },
+  {
+    "text": "kill all the lights",
+    "category": 6,
+    "kind": "home automation",
+    "lights": "everything",
+    "action": "off",
+    "got": {
+      "kind": "home automation",
+      "lights": "everything",
+      "action": "off"
+    },
+    "calls": [
+      [
+        "control_light",
+        {
+          "device_name": "room light 1",
+          "brightness": 0
+        }
+      ],
+      [
+        "control_light",
+        {
+          "device_name": "room light 2",
+          "brightness": 0
+        }
+      ],
+      [
+        "control_light",
+        {
+          "device_name": "room light 3",
+          "brightness": 0
+        }
+      ],
+      [
+        "control_light",
+        {
+          "brightness": 0,
+          "device_name": "room light 4"
+        }
+      ],
+      [
+        "control_light",
+        {
+          "device_name": "monitor light",
+          "brightness": 0
+        }
+      ]
+    ],
+    "checks": {
+      "kind": true,
+      "lights": true,
+      "action": true,
+      "no extra": true
+    },
+    "ms": 5625.825124967378,
+    "prompt_tokens": 1686,
+    "output_tokens": 148
+  },
+  {
+    "text": "shut everything off",
+    "category": 6,
+    "kind": "home automation",
+    "lights": "everything",
+    "action": "off",
+    "got": {
+      "kind": "home automation",
+      "lights": "everything",
+      "action": "off"
+    },
+    "calls": [
+      [
+        "set_volume",
+        {
+          "volume": 0
+        }
+      ],
+      [
+        "control_light",
+        {
+          "device_name": "room light 1",
+          "brightness": 0
+        }
+      ],
+      [
+        "control_light",
+        {
+          "device_name": "room light 2",
+          "brightness": 0
+        }
+      ],
+      [
+        "control_light",
+        {
+          "device_name": "room light 3",
+          "brightness": 0
+        }
+      ],
+      [
+        "control_light",
+        {
+          "device_name": "room light 4",
+          "brightness": 0
+        }
+      ],
+      [
+        "control_light",
+        {
+          "brightness": 0,
+          "device_name": "monitor light"
+        }
+      ]
+    ],
+    "checks": {
+      "kind": true,
+      "lights": true,
+      "action": true,
+      "no extra": false
+    },
+    "ms": 6392.755417036824,
+    "prompt_tokens": 1686,
+    "output_tokens": 168
+  },
+  {
+    "text": "monitor light off please",
+    "category": 6,
+    "kind": "home automation",
+    "lights": "monitor light",
+    "action": "off",
+    "got": {
+      "kind": "home automation",
+      "lights": "monitor light",
+      "action": "off"
+    },
+    "calls": [
+      [
+        "control_light",
+        {
+          "brightness": 0,
+          "device_name": "monitor light"
+        }
+      ]
+    ],
+    "checks": {
+      "kind": true,
+      "lights": true,
+      "action": true,
+      "no extra": true
+    },
+    "ms": 1114.732499991078,
+    "prompt_tokens": 1686,
+    "output_tokens": 28
+  },
+  {
+    "text": "flip on room light 4",
+    "category": 6,
+    "kind": "home automation",
+    "lights": "room light 4",
+    "action": "on",
+    "got": {
+      "kind": "home automation",
+      "lights": "room light 4",
+      "action": "on"
+    },
+    "calls": [
+      [
+        "control_light",
+        {
+          "device_name": "room light 4"
+        }
+      ]
+    ],
+    "checks": {
+      "kind": true,
+      "lights": true,
+      "action": true,
+      "no extra": true
+    },
+    "ms": 973.3770420425572,
+    "prompt_tokens": 1688,
+    "output_tokens": 24
+  },
+  {
+    "text": "cut the monitor light",
+    "category": 6,
+    "kind": "home automation",
+    "lights": "monitor light",
+    "action": "off",
+    "got": {
+      "kind": "home automation",
+      "lights": "monitor light",
+      "action": "off"
+    },
+    "calls": [
+      [
+        "control_light",
+        {
+          "device_name": "monitor light",
+          "brightness": 0
+        }
+      ]
+    ],
+    "checks": {
+      "kind": true,
+      "lights": true,
+      "action": true,
+      "no extra": true
+    },
+    "ms": 1118.786875042133,
+    "prompt_tokens": 1686,
+    "output_tokens": 28
+  },
+  {
+    "text": "get the room lights on",
+    "category": 6,
+    "kind": "home automation",
+    "lights": "room lights",
+    "action": "on",
+    "got": {
+      "kind": "home automation",
+      "lights": "room lights",
+      "action": "on"
+    },
+    "calls": [
+      [
+        "control_light",
+        {
+          "device_name": "room light 1",
+          "brightness": 100
+        }
+      ],
+      [
+        "control_light",
+        {
+          "device_name": "room light 2",
+          "brightness": 100
+        }
+      ],
+      [
+        "control_light",
+        {
+          "device_name": "room light 3",
+          "brightness": 100
+        }
+      ],
+      [
+        "control_light",
+        {
+          "device_name": "room light 4",
+          "brightness": 100
+        }
+      ]
+    ],
+    "checks": {
+      "kind": true,
+      "lights": true,
+      "action": true,
+      "no extra": true
+    },
+    "ms": 4896.612666954752,
+    "prompt_tokens": 1687,
+    "output_tokens": 128
+  },
+  {
+    "text": "fire up all the lights",
+    "category": 6,
+    "kind": "home automation",
+    "lights": "everything",
+    "action": "on",
+    "got": {
+      "kind": "home automation",
+      "lights": "everything",
+      "action": "on"
+    },
+    "calls": [
+      [
+        "control_light",
+        {
+          "device_name": "room light 1",
+          "brightness": 100
+        }
+      ],
+      [
+        "control_light",
+        {
+          "device_name": "room light 2",
+          "brightness": 100
+        }
+      ],
+      [
+        "control_light",
+        {
+          "device_name": "room light 3",
+          "brightness": 100
+        }
+      ],
+      [
+        "control_light",
+        {
+          "device_name": "room light 4",
+          "brightness": 100
+        }
+      ],
+      [
+        "control_light",
+        {
+          "brightness": 100,
+          "device_name": "monitor light"
+        }
+      ]
+    ],
+    "checks": {
+      "kind": true,
+      "lights": true,
+      "action": true,
+      "no extra": true
+    },
+    "ms": 6018.53308302816,
+    "prompt_tokens": 1687,
+    "output_tokens": 158
+  },
+  {
+    "text": "turn on the car heater",
+    "category": 7,
+    "kind": "tesla",
+    "got": {
+      "kind": "tesla"
+    },
+    "calls": [
+      [
+        "prep_car",
+        {
+          "car_name": "The Sensei Mobile",
+          "temp": 75
+        }
+      ]
+    ],
+    "checks": {
+      "kind": true,
+      "no extra": true
+    },
+    "ms": 1239.7757080034353,
+    "prompt_tokens": 1687,
+    "output_tokens": 31
+  },
+  {
+    "text": "warm up the car",
+    "category": 7,
+    "kind": "tesla",
+    "got": {
+      "kind": "tesla"
+    },
+    "calls": [
+      [
+        "prep_car",
+        {
+          "car_name": "The Sensei Mobile",
+          "temp": 75
+        }
+      ]
+    ],
+    "checks": {
+      "kind": true,
+      "no extra": true
+    },
+    "ms": 1247.4432500312105,
+    "prompt_tokens": 1686,
+    "output_tokens": 31
+  },
+  {
+    "text": "take me to the gym",
+    "category": 7,
+    "kind": "tesla",
+    "got": {
+      "kind": "other"
+    },
+    "calls": [],
+    "checks": {
+      "kind": false,
+      "no extra": true
+    },
+    "ms": 1311.2039159750566,
+    "prompt_tokens": 1687,
+    "output_tokens": 33
+  },
+  {
+    "text": "I'm feeling blue",
+    "category": 7,
+    "kind": "other",
+    "got": {
+      "kind": "other"
+    },
+    "calls": [],
+    "checks": {
+      "kind": true
+    },
+    "ms": 784.3483330216259,
+    "prompt_tokens": 1686,
+    "output_tokens": 19
+  },
+  {
+    "text": "play some music",
+    "category": 7,
+    "kind": "other",
+    "got": {
+      "kind": "other"
+    },
+    "calls": [],
+    "checks": {
+      "kind": true
+    },
+    "ms": 1399.6417499729432,
+    "prompt_tokens": 1685,
+    "output_tokens": 36
+  },
+  {
+    "text": "skip this song",
+    "category": 7,
+    "kind": "other",
+    "got": {
+      "kind": "other"
+    },
+    "calls": [
+      [
+        "skip_song",
+        {}
+      ]
+    ],
+    "checks": {
+      "kind": true
+    },
+    "ms": 641.7964999563992,
+    "prompt_tokens": 1685,
+    "output_tokens": 16
+  },
+  {
+    "text": "turn up the volume",
+    "category": 7,
+    "kind": "other",
+    "got": {
+      "kind": "other"
+    },
+    "calls": [
+      [
+        "set_volume",
+        {
+          "volume": 85
+        }
+      ]
+    ],
+    "checks": {
+      "kind": true
+    },
+    "ms": 867.0209580450319,
+    "prompt_tokens": 1686,
+    "output_tokens": 21
+  },
+  {
+    "text": "what's the weather like",
+    "category": 7,
+    "kind": "other",
+    "got": {
+      "kind": "other"
+    },
+    "calls": [],
+    "checks": {
+      "kind": true
+    },
+    "ms": 1763.3971669711173,
+    "prompt_tokens": 1687,
+    "output_tokens": 45
+  },
+  {
+    "text": "it's too dark in here",
+    "category": 8,
+    "result": "qwen",
+    "got": {
+      "kind": "other"
+    },
+    "calls": [],
+    "checks": {
+      "handoff": true
+    },
+    "ms": 1625.3628330305219,
+    "prompt_tokens": 1688,
+    "output_tokens": 41
+  },
+  {
+    "text": "I'm going to bed",
+    "category": 8,
+    "result": "qwen",
+    "got": {
+      "kind": "other"
+    },
+    "calls": [],
+    "checks": {
+      "handoff": true
+    },
+    "ms": 791.3598329760134,
+    "prompt_tokens": 1687,
+    "output_tokens": 19
+  },
+  {
+    "text": "it's way too bright",
+    "category": 8,
+    "result": "qwen",
+    "got": {
+      "kind": "other"
+    },
+    "calls": [
+      [
+        "set_volume",
+        {
+          "volume": 0
+        }
+      ]
+    ],
+    "checks": {
+      "handoff": true
+    },
+    "ms": 828.783500008285,
+    "prompt_tokens": 1687,
+    "output_tokens": 20
+  },
+  {
+    "text": "I can't see anything",
+    "category": 8,
+    "result": "qwen",
+    "got": {
+      "kind": "other"
+    },
+    "calls": [],
+    "checks": {
+      "handoff": true
+    },
+    "ms": 1470.0592500157654,
+    "prompt_tokens": 1687,
+    "output_tokens": 37
+  },
+  {
+    "text": "turn on the kitchen light",
+    "category": 9,
+    "result": "qwen",
+    "got": {
+      "kind": "home automation",
+      "lights": "room light 1",
+      "action": "on"
+    },
+    "calls": [
+      [
+        "control_light",
+        {
+          "device_name": "room light 1",
+          "brightness": 100
+        }
+      ]
+    ],
+    "checks": {
+      "handoff": false
+    },
+    "ms": 1286.9734999840148,
+    "prompt_tokens": 1687,
+    "output_tokens": 32
+  },
+  {
+    "text": "turn off the porch light",
+    "category": 9,
+    "result": "qwen",
+    "got": {
+      "kind": "home automation",
+      "lights": "porch light",
+      "action": "off"
+    },
+    "calls": [
+      [
+        "control_light",
+        {
+          "device_name": "porch light",
+          "brightness": 0
+        }
+      ]
+    ],
+    "checks": {
+      "handoff": false
+    },
+    "ms": 1175.0271249911748,
+    "prompt_tokens": 1687,
+    "output_tokens": 29
+  },
+  {
+    "text": "turn on room light 5",
+    "category": 9,
+    "result": "qwen",
+    "got": {
+      "kind": "other"
+    },
+    "calls": [],
+    "checks": {
+      "handoff": true
+    },
+    "ms": 2086.3223749911413,
+    "prompt_tokens": 1688,
+    "output_tokens": 53
+  }
+]

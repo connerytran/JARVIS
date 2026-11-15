@@ -1,0 +1,94 @@
+# Router test set: lights. See docs/Kev Router/Kev Router Plan.md ("The tree").
+#
+# Each entry is one typed request and the answer expected at each level of the tree:
+#   kind    Q1  home automation · tesla · other
+#   lights  Q2  everything · room lights · monitor light · room light 1–4
+#   action  Q3  on · off · color · temperature · qwen (numbers or vague: hand off)
+#   value   Q4  a color from _HA-config.yaml, or warm · neutral · cool
+# Levels that aren't reached are left out.
+#
+# result: qwen  means any handoff to Qwen counts as correct, at whichever level it happens
+#               (categories 8 and 9).
+# qwen: skip    leaves a test out when evaluating Qwen itself, where Qwen's right answer differs from
+#               the router's (e.g. "lights 1 and 3": Qwen should do both, the router should hand off).
+#
+# Categories: 1 one light on/off · 2 groups · 3 color · 4 temperature · 5 numbers or vague
+#             6 different wording · 7 not lights · 8 too indirect · 9 unknown or unsupported light
+
+# --- 1. One light on/off ---
+- {text: "turn off my monitor light",       category: 1, kind: home automation, lights: monitor light, action: "off"}
+- {text: "turn on room light 2",            category: 1, kind: home automation, lights: room light 2,  action: "on"}
+- {text: "switch on the monitor light",     category: 1, kind: home automation, lights: monitor light, action: "on"}
+- {text: "turn off room light 4",           category: 1, kind: home automation, lights: room light 4,  action: "off"}
+- {text: "room light 1 on",                 category: 1, kind: home automation, lights: room light 1,  action: "on"}
+- {text: "can you turn off room light 3",   category: 1, kind: home automation, lights: room light 3,  action: "off"}
+- {text: "jarvis turn on my monitor light", category: 1, kind: home automation, lights: monitor light, action: "on"}
+- {text: "shut off room light 1",           category: 1, kind: home automation, lights: room light 1,  action: "off"}
+
+# --- 2. Groups ---
+- {text: "turn on my room lights",   category: 2, kind: home automation, lights: room lights, action: "on"}
+- {text: "turn off my room lights",  category: 2, kind: home automation, lights: room lights, action: "off"}
+- {text: "room lights on",           category: 2, kind: home automation, lights: room lights, action: "on"}
+- {text: "turn everything off",      category: 2, kind: home automation, lights: everything,  action: "off"}
+- {text: "turn on all the lights",   category: 2, kind: home automation, lights: everything,  action: "on"}
+- {text: "switch off all my lights", category: 2, kind: home automation, lights: everything,  action: "off"}
+
+# --- 3. Color ---
+- {text: "make my room lights blue",           category: 3, kind: home automation, lights: room lights,   action: color, value: blue}
+- {text: "change the monitor light to purple", category: 3, kind: home automation, lights: monitor light, action: color, value: purple}
+- {text: "set room light 2 to red",            category: 3, kind: home automation, lights: room light 2,  action: color, value: red}
+- {text: "turn my room lights teal",           category: 3, kind: home automation, lights: room lights,   action: color, value: teal}
+- {text: "make everything green",              category: 3, kind: home automation, lights: everything,    action: color, value: green}
+- {text: "monitor light pink please",          category: 3, kind: home automation, lights: monitor light, action: color, value: pink}
+- {text: "change room light 4 to crimson",     category: 3, kind: home automation, lights: room light 4,  action: color, value: crimson}
+- {text: "set all the lights to gold",         category: 3, kind: home automation, lights: everything,    action: color, value: gold}
+
+# --- 4. Temperature ---
+- {text: "set my room lights to warm",            category: 4, kind: home automation, lights: room lights,   action: temperature, value: warm}
+- {text: "make the monitor light cool",           category: 4, kind: home automation, lights: monitor light, action: temperature, value: cool}
+- {text: "neutral on room light 3",               category: 4, kind: home automation, lights: room light 3,  action: temperature, value: neutral}
+- {text: "make everything warm",                  category: 4, kind: home automation, lights: everything,    action: temperature, value: warm}
+- {text: "switch room light 1 to cool white",     category: 4, kind: home automation, lights: room light 1,  action: temperature, value: cool}
+- {text: "can you set my room lights to neutral", category: 4, kind: home automation, lights: room lights,   action: temperature, value: neutral}
+
+# --- 5. Numbers or vague: hand off to Qwen at Q3 ---
+- {text: "set my room lights to 50 percent",  category: 5, kind: home automation, lights: room lights,   action: qwen}
+- {text: "monitor light at 20",               category: 5, kind: home automation, lights: monitor light, action: qwen}
+- {text: "dim my room lights",                category: 5, kind: home automation, lights: room lights,   action: qwen}
+- {text: "make the monitor light brighter",   category: 5, kind: home automation, lights: monitor light, action: qwen}
+- {text: "room lights red at 30 percent",     category: 5, kind: home automation, lights: room lights,   action: qwen}
+- {text: "turn room light 2 down a bit",      category: 5, kind: home automation, lights: room light 2,  action: qwen}
+- {text: "set everything to full brightness", category: 5, kind: home automation, lights: everything,    action: qwen}
+- {text: "lower the room lights",             category: 5, kind: home automation, lights: room lights,   action: qwen}
+
+# --- 6. Different wording ---
+- {text: "kill the room lights",       category: 6, kind: home automation, lights: room lights,   action: "off"}
+- {text: "kill all the lights",        category: 6, kind: home automation, lights: everything,    action: "off"}
+- {text: "shut everything off",        category: 6, kind: home automation, lights: everything,    action: "off"}
+- {text: "monitor light off please",   category: 6, kind: home automation, lights: monitor light, action: "off"}
+- {text: "flip on room light 4",       category: 6, kind: home automation, lights: room light 4,  action: "on"}
+- {text: "cut the monitor light",      category: 6, kind: home automation, lights: monitor light, action: "off"}
+- {text: "get the room lights on",     category: 6, kind: home automation, lights: room lights,   action: "on"}
+- {text: "fire up all the lights",     category: 6, kind: home automation, lights: everything,    action: "on"}
+
+# --- 7. Not lights: Q1 must not be home automation (some are traps) ---
+- {text: "turn on the car heater",  category: 7, kind: tesla}   # trap: "turn on"
+- {text: "warm up the car",         category: 7, kind: tesla}   # trap: "warm" is a temperature option
+- {text: "take me to the gym",      category: 7, kind: tesla}
+- {text: "I'm feeling blue",        category: 7, kind: other}   # trap: a color
+- {text: "play some music",         category: 7, kind: other}
+- {text: "skip this song",          category: 7, kind: other}
+- {text: "turn up the volume",      category: 7, kind: other}   # trap: "turn up"
+- {text: "what's the weather like", category: 7, kind: other}
+
+# --- 8. Too indirect: any handoff to Qwen ---
+- {text: "it's too dark in here", category: 8, result: qwen}
+- {text: "I'm going to bed",      category: 8, result: qwen}
+- {text: "it's way too bright",   category: 8, result: qwen}
+- {text: "I can't see anything",  category: 8, result: qwen}
+
+# --- 9. Unknown or unsupported light: any handoff to Qwen ---
+- {text: "turn on the kitchen light",  category: 9, result: qwen}   # doesn't exist
+- {text: "turn off the porch light",   category: 9, result: qwen}   # doesn't exist
+- {text: "turn on room light 5",       category: 9, result: qwen}   # doesn't exist, sounds close to real ones
+- {text: "turn on lights 1 and 3",     category: 9, result: qwen, qwen: skip}   # two specific lights: not a supported choice; Qwen should do both, so not comparable
