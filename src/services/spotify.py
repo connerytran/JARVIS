@@ -80,6 +80,24 @@ def search_song(song_name: str=None, artist_name: str=None):
         return {"status": "error", "message": f"An error occurred: {str(e)}"}
 
 
+def get_current_song() -> dict:
+    """Get the currently playing song on Spotify."""
+    try:
+        playback = SPOTIFY.current_playback()
+        if playback and playback['is_playing']:
+            track = playback['item']
+            return {
+                "status": "success",
+                "song_name": track['name'],
+                "artist_name": track['artists'][0]['name'],
+                "album_name": track['album']['name'],
+                "uri": track['uri']
+            }
+        else:
+            return {"status": "error", "message": "No song is currently playing on Spotify."}
+    except Exception as e:
+        return {"status": "error", "message": f"An error occurred: {str(e)}"}
+
 
 def play_song(song_uid: str = None) -> dict:
     """ ALWAYS USE search_song BEFORE THIS TO GET A VALID SONG UID.
@@ -228,4 +246,4 @@ def previous_song() -> dict:
 
 
 
-TOOLS = [search_song, play_song, pause_song, resume_song, skip_song, previous_song]
+TOOLS = [search_song, play_song, pause_song, resume_song, skip_song, previous_song, get_current_song]
