@@ -16,6 +16,33 @@ def set_volume(volume: int) -> dict:
         return {"status": "error", "message": f"Failed to set system volume: {e}"}
 
 
+def increase_volume(increment: int) -> dict:
+    """Increase the system volume on the device by a specified increment.
+    Args:
+      increment: The amount to increase the volume by (0-100)
+    """
+    try:
+        current_volume = int(osascript("output volume of (get volume settings)"))
+        new_volume = max(0, min(100, current_volume + int(increment)))
+        osascript(f"set volume output volume {new_volume}" + (" without output muted" if new_volume > 0 else ""))
+        return {"status": "success", "message": f"System volume increased to {new_volume}%."}
+    except Exception as e:
+        return {"status": "error", "message": f"Failed to increase system volume: {e}"}
+
+
+def decrease_volume(decrement: int) -> dict:
+    """Decrease the system volume on the device by a specified decrement.
+    Args:
+      decrement: The amount to decrease the volume by (0-100)
+    """
+    try:
+        current_volume = int(osascript("output volume of (get volume settings)"))
+        new_volume = max(0, min(100, current_volume - int(decrement)))
+        osascript(f"set volume output volume {new_volume}" + (" without output muted" if new_volume > 0 else ""))
+        return {"status": "success", "message": f"System volume decreased to {new_volume}%."}
+    except Exception as e:
+        return {"status": "error", "message": f"Failed to decrease system volume: {e}"}
+
 
 def get_volume() -> dict:
     """Get the current system volume on the device."""
@@ -29,4 +56,4 @@ def get_volume() -> dict:
 
 
 
-TOOLS = [set_volume, get_volume]
+TOOLS = [set_volume, get_volume, increase_volume, decrease_volume]
