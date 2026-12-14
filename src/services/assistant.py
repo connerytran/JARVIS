@@ -7,3 +7,5 @@ def follow_up(follow_up_question: str):
     If you need to perform other actions first (e.g. search before asking), call those tools first, then call follow_up last.
     """
     return follow_up_question
+
+TOOLS = [follow_up]
