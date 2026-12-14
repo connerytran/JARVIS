@@ -66,6 +66,7 @@ class JarvisMachine(StateMachine):
     # ------------- Thinking State --------------
     def on_enter_thinking(self):
         logger.info("Entering Thinking state. Generating response...")
+        _ducking.release()
         try:
             self.response: ChatResponse = chat(
                 model='qwen2.5:7b',
@@ -109,7 +110,7 @@ class JarvisMachine(StateMachine):
 
     # ------------- Speaking State --------------
     def on_enter_speaking(self):
-
+        _ducking.duck()
         if self.follow_up_flag:
             content = self.messages[-1]['content']
             logger.info(f"JARVIS: {content}")
